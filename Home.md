@@ -1,1 +1,3 @@
-Welcome to the rayshud wiki!
+### Welcome to the rayshud wiki!
+
+* [Installation Guide](https://github.com/raysfire/rayshud/wiki/How-to-install)
