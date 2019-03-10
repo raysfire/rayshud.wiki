@@ -1,5 +1,5 @@
 ### Version: Heavy Update (probably)
-- Updated the Matchmaking Dashboard, Rank Panel, Replay, Trading, Item Selection, War Paint, Backpack, Player Stats, Workshop, Arena Mode, Capture the Flag, Tournament and Item Preview panels
+- Updated the Matchmaking Dashboard, Rank Panel, Replay, Trading, Item Selection, War Paint, Backpack, Player Stats, Workshop, Arena Mode, Capture the Flag, Tournament and Item Preview
 - Implemented Clovervidia's Closed Captions
 - Added a Show Stock Weapons checkbox to the Backpack page
 - Updated the Mann Co. Store
