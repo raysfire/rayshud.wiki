@@ -2,6 +2,7 @@
 - Updated the Matchmaking Dashboard, Rank Panel, Replay, Trading, Item Selection, War Paint, Backpack, Player Stats, Workshop, Arena Mode, Capture the Flag and Tournament panels
 - Implemented Clovervidia's Closed Captions
 - Added a Show Stock Weapons checkbox to the Backpack page
+- Fixed the floating TargetID health not being visible as Spy/Medic
 - Updated the Mann Co. Store
    - Fixed the store item tooltips not displaying properly
    - Updated the item preview panel and fullscreen view
